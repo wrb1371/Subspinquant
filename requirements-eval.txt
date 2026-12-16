@@ -1,0 +1,4 @@
+-r requirements.txt
+lm-eval==0.4.4
+datasets==2.20.0
+evaluate==0.4.6
